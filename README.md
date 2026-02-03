@@ -55,6 +55,30 @@ Perfect for confirming:
 - **Brand consistency** - Customize colors and styles to match your design
 - **Trust & safety** - Shows you care about preventing user mistakes
 
+## File Structure
+
+```
+├── Linda.ts                    # Main orchestrator class
+├── types.ts                    # TypeScript interfaces & types
+├── constants.ts                # Configuration constants
+├── utils.ts                    # Utility functions
+├── DOMBuilder.ts              # DOM element creation
+├── AnimationController.ts     # Animation logic
+└── InteractionHandler.ts      # User interaction handling
+```
+
+## Architecture Flow
+
+```
+Linda.ts
+  ↓ creates
+  ├── DOMBuilder → Craete DOM elements
+  ├── AnimationController → animations
+  └── InteractionHandler → User events
+        ↓ uses
+        └── AnimationController → update visuals
+```
+
 ## Installation
 
 ```typescript
